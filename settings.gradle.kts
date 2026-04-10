@@ -21,4 +21,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "WorldMapCompose"
 include(":app")
- 
+include(":worldmap")
